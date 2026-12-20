@@ -1,0 +1,40 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem auto;
+  max-width: 40rem;
+  padding: 0 1rem;
+}
+
+.sample {
+  background: #fff4d6;
+  padding: 0.5rem 0.75rem;
+}
+
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.slot-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.slot {
+  border: 1px solid #888;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  padding: 0.4rem 0.75rem;
+}
+
+.slot[aria-checked='true'] {
+  background: #1d1d1f;
+  color: #fff;
+}
+
+.slot:focus-visible {
+  outline: 3px solid #2f6fde;
+  outline-offset: 2px;
+}

@@ -1,0 +1,36 @@
+{
+  "name": "booking-slot-rules-and-picker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Online booking slot rules as Jest tests, and a keyboard-accessible time slot picker that always shows the salon's local time.",
+  "scripts": {
+    "test": "jest",
+    "test:tz": "cross-env TZ=America/Los_Angeles jest test/picker --verbose && cross-env TZ=Australia/Sydney jest test/picker --verbose",
+    "test:naive": "cross-env SLOT_TIME=naive jest test/dst",
+    "typecheck": "tsc --noEmit",
+    "dev": "rsbuild dev",
+    "build": "rsbuild build"
+  },
+  "dependencies": {
+    "@date-fns/tz": "1.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "2.3.10",
+    "@rsbuild/plugin-react": "2.1.1",
+    "@swc/core": "1.16.31",
+    "@swc/jest": "0.2.39",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/jest-dom": "8.0.0",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.15",
+    "@types/jest": "30.0.0",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "cross-env": "10.1.0",
+    "jest": "30.5.2",
+    "jest-environment-jsdom": "30.5.2",
+    "typescript": "7.1.2"
+  }
+}
